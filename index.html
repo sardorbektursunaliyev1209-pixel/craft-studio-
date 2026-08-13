@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Craft Studio — IT Solutions</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"> 
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" /><style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; }
+  .container_1200 { max-width: 1200px; width: 100%; margin: 0 auto; }
+</style>
+</head>
+<body class="bg-white">
+       <a href="https://t.me/javohirazam0v"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="
+    fixed
+    right-5
+    bottom-5
+    z-[9999]
+    w-14
+    h-14
+    rounded-full
+    bg-[#F7C107]
+    border-[3px]
+    border-white
+    shadow-[0_3px_12px_rgba(0,0,0,0.25)]
+    flex
+    items-center
+    justify-center
+    hover:scale-110
+    active:scale-95
+    transition-all
+    duration-300
+    cursor-pointer
+  "
+>
+  <i class="fa-solid fa-comments text-white text-2xl"></i>
+</a>
+
+   <nav class="sticky top-0 z-50 bg-[#F7C107]">
+      <div class="max-w-[1200px] mx-auto px-5">
+        <div class="flex items-center justify-between py-4 md:py-5">
+          <a href="/" class="flex items-center gap-3">
+            <div
+              class="w-10 h-10 rounded-xl bg-[#111111] flex items-center justify-center shrink-0"
+            >
+              <i class="fa-solid fa-code text-[#F4B400]"></i>
+            </div>
+            <div>
+              <h1
+                class="text-2xl md:text-4xl font-bold leading-none text-black"
+              >
+                Craft Studio
+              </h1>
+              <p class="text-gray-700 font-medium text-sm md:text-base">
+                IT Solutions
+              </p>
+            </div>
+          </a>
+
+          <ul class="hidden md:flex items-center gap-8 lg:gap-10 font-medium">
+            <a href="#hero"
+              class="relative text-[#64748b] hover:text-black transition-all duration-300 after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-slate-900 after:transition-all after:duration-300 hover:after:w-full cursor-pointer"
+            >
+              Bosh Sahifa
+            </a>
+            <a href="#services"
+              class="relative text-[#64748b] hover:text-black transition-all duration-300 after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-slate-900 after:transition-all after:duration-300 hover:after:w-full cursor-pointer"
+            >
+              Xizmatlar
+            </a>
+            <a href="#project"
+              class="relative text-[#64748b] hover:text-black transition-all duration-300 after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-slate-900 after:transition-all after:duration-300 hover:after:w-full cursor-pointer"
+            >
+              Bizning Ishlarimiz
+            </a>
+            <a href="#tariflar"
+              class="relative text-[#64748b] hover:text-black transition-all duration-300 after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-slate-900 after:transition-all after:duration-300 hover:after:w-full cursor-pointer"
+            >
+              Tariflar
+            </a>
+          </ul>
+
+          <div class="relative hidden md:block">
+            <button
+              id="langBtnDesktop"
+              class="flex items-center gap-2 bg-black/10 hover:bg-black/15 transition-colors px-4 py-2 rounded-full cursor-pointer"
+            >
+              <img
+                id="langFlagDesktop"
+                class="w-7 h-5 object-cover rounded-sm"
+                src="https://flagcdn.com/w40/uz.png"
+                alt="O'zbekcha"
+              />
+              <span id="langLabelDesktop" class="font-medium">O'zbekcha</span>
+              <i class="fa-solid fa-chevron-down text-xs"></i>
+            </button>
+            <div
+              id="langDropdownDesktop"
+              class="hidden absolute right-0 mt-2 w-40 bg-white rounded-xl shadow-lg overflow-hidden"
+            >
+              <button
+                data-flag="https://flagcdn.com/w40/uz.png"
+                data-label="O'zbekcha"
+                class="lang-option w-full flex items-center gap-2 px-4 py-3 hover:bg-gray-100 text-left"
+              >
+                <img
+                  src="https://flagcdn.com/w40/uz.png"
+                  class="w-6 h-4 object-cover rounded-sm"
+                />
+                O'zbekcha
+              </button>
+              <button
+                data-flag="https://flagcdn.com/w40/ru.png"
+                data-label="Русский"
+                class="lang-option w-full flex items-center gap-2 px-4 py-3 hover:bg-gray-100 text-left"
+              >
+                <img
+                  src="https://flagcdn.com/w40/ru.png"
+                  class="w-6 h-4 object-cover rounded-sm"
+                />
+                Русский
+              </button>
+              <button
+                data-flag="https://flagcdn.com/w40/gb.png"
+                data-label="English"
+                class="lang-option w-full flex items-center gap-2 px-4 py-3 hover:bg-gray-100 text-left"
+              >
+                <img
+                  src="https://flagcdn.com/w40/gb.png"
+                  class="w-6 h-4 object-cover rounded-sm"
+                />
+                English
+              </button>
+            </div>
+          </div>
+
+          <button
+            id="menuToggle"
+            class="md:hidden w-11 h-11 rounded-xl bg-black text-white flex items-center justify-center hover:scale-105 active:scale-95 transition-all cursor-pointer"
+          >
+            <i id="iconMenu" class="fa-solid fa-bars text-lg"></i>
+            <i id="iconClose" class="fa-solid fa-xmark text-lg hidden"></i>
+          </button>
+        </div>
+
+        <div
+          id="mobileMenu"
+          class="md:hidden overflow-hidden max-h-0 transition-all duration-300 ease-in-out"
+        >
+          <div class="bg-white rounded-3xl p-4 shadow-xl mb-4">
+            <div class="flex flex-col gap-2">
+              <li
+                class="px-5 py-4 rounded-2xl font-semibold hover:bg-[#F7C107] transition-colors list-none "
+              >
+              <a href="#  hero">Bosh Sahifa</a>
+                
+              </li>
+              
+              <li
+                class="px-5 py-4 rounded-2xl font-semibold hover:bg-[#F7C107] transition-colors list-none "
+              >
+              <a href="#services">
+                Xizmatlar
+
+              </a>
+              </li>
+              
+              <li
+                class="px-5 py-4 rounded-2xl font-semibold hover:bg-[#F7C107] transition-colors list-none "
+              >
+              <a href="#project">
+                                Bizning Ishlarimiz
+
+              </a>
+              </li>
+              <li
+                class="px-5 py-4 rounded-2xl font-semibold hover:bg-[#F7C107] transition-colors list-none "
+              >
+              <a href="#tariflar">
+                Tariflar
+              </a>
+                
+              </li>
+              
+            </div>
+
+            <button
+              id="langBtnMobile"
+              class="w-full mt-3 flex items-center justify-between px-5 py-4 rounded-2xl bg-gray-100 hover:bg-gray-200 transition-colors cursor-pointer"
+            >
+              <div class="flex items-center gap-3">
+                <img
+                  id="langFlagMobile"
+                  src="https://flagcdn.com/w40/uz.png"
+                  alt=""
+                  class="w-7 h-5 object-cover rounded-sm"
+                />
+                <span id="langLabelMobile" class="font-semibold"
+                  >O'zbekcha</span
+                >
+              </div>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Mobile Menu Container -->
+<div
+  id="mobileMenu"
+  class="md:hidden overflow-hidden max-h-0 opacity-0 transition-all duration-300 ease-in-out"
+>
+  <div class="bg-white/95 backdrop-blur-md rounded-3xl p-5 shadow-2xl my-3 border border-black/5">
+    <ul class="flex flex-col gap-2 p-0 m-0">
+      <li>
+        <a 
+          href="#hero" 
+          class="block px-5 py-3.5 rounded-2xl font-semibold text-gray-800 hover:bg-[#F7C107] hover:text-black transition-all active:scale-98"
+        >
+          Bosh Sahifa
+        </a>
+      </li>
+      <li>
+        <a 
+          href="#services" 
+          class="block px-5 py-3.5 rounded-2xl font-semibold text-gray-800 hover:bg-[#F7C107] hover:text-black transition-all active:scale-98"
+        >
+          Xizmatlar
+        </a>
+      </li>
+      <li>
+        <a 
+          href="#project" 
+          class="block px-5 py-3.5 rounded-2xl font-semibold text-gray-800 hover:bg-[#F7C107] hover:text-black transition-all active:scale-98"
+        >
+          Bizning Ishlarimiz
+        </a>
+      </li>
+      <li>
+        <a 
+          href="#tariflar" 
+          class="block px-5 py-3.5 rounded-2xl font-semibold text-gray-800 hover:bg-[#F7C107] hover:text-black transition-all active:scale-98"
+        >
+          Tariflar
+        </a>
+      </li>
+    </ul>
+
+    <!-- Tilni tanlash tugmasi -->
+    <button
+      id="langBtnMobile"
+      class="w-full mt-4 flex items-center justify-between px-5 py-3.5 rounded-2xl bg-gray-100 hover:bg-gray-200 transition-colors cursor-pointer"
+    >
+      <div class="flex items-center gap-3">
+        <img
+          id="langFlagMobile"
+          src="https://flagcdn.com/w40/uz.png"
+          alt="O'zbekcha"
+          class="w-7 h-5 object-cover rounded-sm"
+        />
+        <span id="langLabelMobile" class="font-semibold text-gray-900">O'zbekcha</span>
+      </div>
+      <i class="fa-solid fa-chevron-down text-sm text-gray-600"></i>
+    </button>
+  </div>
+</div>
+    </nav>
+
+<section id="hero" class="bg-[#FFC629] py-[50] sm:py-16">
+  <div class="container_1200 px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col lg:flex-row lg:gap-8 justify-between items-center">
+
+      <div class="w-full lg:w-1/2">
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-black">
+          Web Sayt Yaratish
+        </h1>
+        <h1 class="inline-block bg-black rounded-2xl w-fit px-4 py-3 mt-4 sm:mt-5 text-2xl sm:text-3xl lg:text-5xl font-bold text-yellow-500">
+          Telegram Botlar
+        </h1>
+        <p class="text-base sm:text-lg mt-4 font-medium text-black/80">
+          Va Biznesingiz Uchun Koplab Yechimlar
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center gap-3 sm:gap-6 mt-6 flex-wrap">
+          <div class="flex items-center gap-2">
+            <span class="w-5 h-5 rounded-full bg-black text-yellow-400 flex items-center justify-center shrink-0">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </span>
+            <span class="font-semibold text-black">Sifatli</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="w-5 h-5 rounded-full bg-black text-yellow-400 flex items-center justify-center shrink-0">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </span>
+            <span class="font-semibold text-black">Tez</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="w-5 h-5 rounded-full bg-black text-yellow-400 flex items-center justify-center shrink-0">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </span>
+            <span class="font-semibold text-black">Ishonchli</span>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-center sm:justify-start gap-1.5 text-black/70 mt-5">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+          <span class="font-medium text-sm">Hammasi rasmiy, shartnoma asosida</span>
+        </div>
+
+        <a href="tel:+998772654355" class="w-full sm:w-fit flex items-center justify-center sm:justify-start gap-3 bg-black text-white font-bold text-base sm:text-lg px-6 py-4 rounded-full mt-6 hover:bg-gray-900 transition-colors duration-200">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="yellow" stroke="yellow"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          <span>+998 (77) 265-43-55</span>
+          <span class="w-6 h-6 rounded-md bg-white/15 flex items-center justify-center shrink-0">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="yellow" stroke-width="2.5"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+          </span>
+        </a>
+      </div>
+
+      <div class="w-full lg:w-1/2 mt-8 lg:mt-0">
+        <div class="w-full max-w-[500px] mx-auto">
+          <img src="images/hero-img/hero-rasm-english.png" alt="Craft Studio" class="w-full h-auto object-contain" onerror="this.style.display='none'">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="container_1200 px-4 sm:px-6 lg:px-8 pt-10 pb-16">
+  <div class="flex items-center justify-between mb-7 gap-3 flex-wrap">
+    <h2 class="text-2xl sm:text-3xl font-bold text-black">Yo'nalishlarimiz</h2>
+    <a href="#" class="flex items-center gap-2 text-yellow-600 font-semibold hover:text-yellow-500 transition-colors duration-200 text-sm sm:text-base">
+      Barcha xizmatlar
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+    </a>
+  </div>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+    <div class="flex flex-col gap-4 bg-slate-50 rounded-2xl p-6 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+      <div class="w-14 h-14 rounded-2xl bg-[#F4B400] flex items-center justify-center">
+       <i class="fa-solid fa-globe"></i>
+      </div>
+      <div>
+        <h3 class="text-black font-bold text-lg mb-1">Sayt yaratish</h3>
+        <p class="text-slate-400 text-base leading-snug">Har qanday murakkablikdagi lending, korporativ portallar, onlayn-do'konlar.</p>
+      </div>
+    </div>
+
+    <div class="flex flex-col gap-4 bg-slate-50 rounded-2xl p-6 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+      <div class="w-14 h-14 rounded-2xl bg-[#F4B400] flex items-center justify-center">
+        <i class="fa-solid fa-robot  "></i>
+      </div>
+      <div>
+        <h3 class="text-black font-bold text-lg mb-1">Telegram Botlar va Mini Ilovalar</h3>
+        <p class="text-slate-400 text-base leading-snug">Biznes uchun funksional Telegram Mini Apps (TMA) va botlar yaratish.</p>
+      </div>
+    </div>
+
+    <div class="flex flex-col gap-4 bg-slate-50 rounded-2xl p-6 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+      <div class="w-14 h-14 rounded-2xl bg-[#F4B400] flex items-center justify-center">
+<i class="fa-solid fa-mobile-screen"></i>      </div>
+      <div>
+        <h3 class="text-black font-bold text-lg mb-1">iOS va Android Ilovalari</h3>
+        <p class="text-slate-400 text-base leading-snug">Nativ va krossplatformali mobil ilovalar va PWA yaratish.</p>
+      </div>
+    </div>
+
+    <div class="flex flex-col gap-4 bg-slate-50 rounded-2xl p-6 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+      <div class="w-14 h-14 rounded-2xl bg-[#F4B400] flex items-center justify-center">
+ <i class="fa-solid fa-users text-2xl text-black"></i>      </div>
+      <div>
+        <h3 class="text-black font-bold text-lg mb-1">CRM Tizimlari</h3>
+        <p class="text-slate-400 text-base leading-snug">Lidlar, mijozlar, sotuvlarni boshqarish va voronkani avtomatlashtirish.</p>
+      </div>
+    </div>
+
+    <div class="flex flex-col gap-4 bg-slate-50 rounded-2xl p-6 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+      <div class="w-14 h-14 rounded-2xl bg-[#F4B400] flex items-center justify-center">
+ <i class="fa-solid fa-sitemap text-2xl text-black"></i>      </div>
+      <div>
+        <h3 class="text-black font-bold text-lg mb-1">ERP Tizimlari</h3>
+        <p class="text-slate-400 text-base leading-snug">Kompleks hisob-kitob, resurslar, ombor va ichki jarayonlarni boshqarish.</p>
+      </div>
+    </div>
+
+    <div class="flex flex-col gap-4 bg-slate-50 rounded-2xl p-6 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+      <div class="w-14 h-14 rounded-2xl bg-[#F4B400] flex items-center justify-center">
+ <i class="fa-solid fa-pen-nib text-2xl text-black"></i>      </div>
+      <div>
+        <h3 class="text-black font-bold text-lg mb-1">UI/UX Dizayn va Brend</h3>
+        <p class="text-slate-400 text-base leading-snug">Zamonaviy UI/UX interfeyslar, firma uslubi va promo-bannerlar.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="technologies" class="py-16">
+  <div class="container_1200 px-4 sm:px-6 lg:px-8">
+    <div class="bg-black text-white rounded-3xl p-8 sm:p-12 shadow-2xl">
+      
+      <h2 class="text-xl sm:text-2xl font-bold text-center text-blue-400 tracking-wider uppercase mb-12">
+      </h2>
+
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-y-10 gap-x-6 text-center">
+        <div class="flex flex-col items-center gap-3 group">
+          <div class="w-16 h-16 rounded-2xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-3xl text-orange-500 group-hover:scale-110 transition-transform">
+            <i class="fa-brands fa-html5"></i>
+          </div>
+          <span class="font-semibold text-sm sm:text-base">HTML</span>
+        </div>
+
+        <div class="flex flex-col items-center gap-3 group">
+          <div class="w-16 h-16 rounded-2xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-3xl text-blue-500 group-hover:scale-110 transition-transform">
+            <i class="fa-brands fa-css3-alt"></i>
+          </div>
+          <span class="font-semibold text-sm sm:text-base">CSS</span>
+        </div>
+
+        <!-- SCSS -->
+        <div class="flex flex-col items-center gap-3 group">
+          <div class="w-16 h-16 rounded-2xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-3xl text-pink-500 group-hover:scale-110 transition-transform">
+            <i class="fa-brands fa-sass"></i>
+          </div>
+          <span class="font-semibold text-sm sm:text-base">SCSS</span>
+        </div>
+
+        <div class="flex flex-col items-center gap-3 group">
+          <div class="w-16 h-16 rounded-2xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-3xl text-purple-500 group-hover:scale-110 transition-transform">
+            <i class="fa-brands fa-bootstrap"></i>
+          </div>
+          <span class="font-semibold text-sm sm:text-base">Bootstrap</span>
+        </div>
+
+        <!-- Tailwind -->
+        <div class="flex flex-col items-center gap-3 group">
+          <div class="w-16 h-16 rounded-2xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-3xl text-sky-400 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-code"></i>
+          </div>
+          <span class="font-semibold text-sm sm:text-base">Tailwind</span>
+        </div>
+
+        <div class="flex flex-col items-center gap-3 group">
+          <div class="w-16 h-16 rounded-2xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-3xl text-yellow-400 group-hover:scale-110 transition-transform">
+            <i class="fa-brands fa-js"></i>
+          </div>
+          <span class="font-semibold text-sm sm:text-base">JavaScript</span>
+        </div>
+
+        <!-- PWA -->
+        <div class="flex flex-col items-center gap-3 group">
+          <div class="w-16 h-16 rounded-2xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-3xl text-purple-400 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+          </div>
+          <span class="font-semibold text-sm sm:text-base">PWA</span>
+        </div>
+
+        <div class="flex flex-col items-center gap-3 group">
+          <div class="w-16 h-16 rounded-2xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-3xl text-emerald-500 group-hover:scale-110 transition-transform">
+            <i class="fa-brands fa-vuejs"></i>
+          </div>
+          <span class="font-semibold text-sm sm:text-base">Vue.js</span>
+        </div>
+
+        <!-- Nuxt -->
+        <div class="flex flex-col items-center gap-3 group">
+          <div class="w-16 h-16 rounded-2xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-3xl text-emerald-400 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-mountain"></i>
+          </div>
+          <span class="font-semibold text-sm sm:text-base">Nuxt</span>
+        </div>
+
+        <div class="flex flex-col items-center gap-3 group">
+          <div class="w-16 h-16 rounded-2xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-3xl text-cyan-400 group-hover:scale-110 transition-transform">
+            <i class="fa-brands fa-react"></i>
+          </div>
+          <span class="font-semibold text-sm sm:text-base">React</span>
+        </div>
+
+        <div class="flex flex-col items-center gap-3 group">
+          <div class="w-16 h-16 rounded-2xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-3xl text-white group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-N"></i>
+          </div>
+          <span class="font-semibold text-sm sm:text-base">Next.js</span>
+        </div>
+
+        <div class="flex flex-col items-center gap-3 group">
+          <div class="w-16 h-16 rounded-2xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-3xl text-green-500 group-hover:scale-110 transition-transform">
+            <i class="fa-brands fa-node-js"></i>
+          </div>
+          <span class="font-semibold text-sm sm:text-base">Node.js</span>
+        </div>
+
+        <div class="flex flex-col items-center gap-3 group">
+          <div class="w-16 h-16 rounded-2xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-3xl text-blue-400 group-hover:scale-110 transition-transform">
+            <i class="fa-brands fa-python"></i>
+          </div>
+          <span class="font-semibold text-sm sm:text-base">Python</span>
+        </div>
+
+        <div class="flex flex-col items-center gap-3 group">
+          <div class="w-16 h-16 rounded-2xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-3xl text-teal-400 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-bolt"></i>
+          </div>
+          <span class="font-semibold text-sm sm:text-base">FastAPI</span>
+        </div>
+
+        <!-- Django -->
+        <div class="flex flex-col items-center gap-3 group">
+          <div class="w-16 h-16 rounded-2xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-3xl text-emerald-600 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-cubes"></i>
+          </div>
+          <span class="font-semibold text-sm sm:text-base">Django</span>
+        </div>
+
+        <div class="flex flex-col items-center gap-3 group">
+          <div class="w-16 h-16 rounded-2xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-3xl text-sky-600 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-database"></i>
+          </div>
+          <span class="font-semibold text-sm sm:text-base">PostgreSQL</span>
+        </div>
+
+        <div class="flex flex-col items-center gap-3 group">
+          <div class="w-16 h-16 rounded-2xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-3xl text-sky-400 group-hover:scale-110 transition-transform">
+            <i class="fa-paper-plane fa-solid"></i>
+          </div>
+          <span class="font-semibold text-sm sm:text-base">Aiogram</span>
+        </div>
+
+        <!-- i18n -->
+        <div class="flex flex-col items-center gap-3 group">
+          <div class="w-16 h-16 rounded-2xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-3xl text-teal-300 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-language"></i>
+          </div>
+          <span class="font-semibold text-sm sm:text-base">i18n</span>
+        </div>
+
+        <div class="flex flex-col items-center gap-3 group">
+          <div class="w-16 h-16 rounded-2xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-3xl text-sky-500 group-hover:scale-110 transition-transform">
+            <i class="fa-brands fa-telegram"></i>
+          </div>
+          <span class="font-semibold text-sm sm:text-base">Telegram App</span>
+        </div>
+
+        <div class="flex flex-col items-center gap-3 group">
+          <div class="w-16 h-16 rounded-2xl bg-zinc-900 border border-zinc-800 flex items-center justify-center text-3xl text-cyan-300 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-atom"></i>
+          </div>
+          <span class="font-semibold text-sm sm:text-base">Electron JS</span>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="project" class="py-16  sm:px-6 lg:px-8">
+  <div class="max-w-[1200px] mx-auto px-4">
+    <h2 class="text-4xl font-bold mb-10">Bizning ishlarimiz</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+      <!-- Card 1 -->
+      <div class="bg-[#0f1729] rounded-xl p-8 flex flex-col flex-wrap gap-4">
+        <span class="inline-block w-fit bg-yellow-400 text-black text-xs font-bold px-3 py-1 rounded">
+          TELEGRAM MINI APP
+        </span>
+        <h3 class="text-white text-2xl font-bold">Husma Estate</h3>
+        <p class="text-gray-400 leading-relaxed">
+          Xaridorlar/ijarachilar va rieltorlarni Telegram ichidagi qulay interfeysda birlashtirib, kvartira qidirish va ijaraga olish/sotib olish jarayonini soddalashtiradigan zamonaviy Telegram Mini App.
+        </p>
+        <div class="flex flex-wrap gap-4 mt-2">
+          <span class="text-yellow-400 text-sm font-medium">#Недвижимость</span>
+          <span class="text-yellow-400 text-sm font-medium">#TMA</span>
+          <span class="text-yellow-400 text-sm font-medium">#Риелторы</span>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-[#0f1729] rounded-xl p-8 flex flex-col gap-4">
+        <span class="inline-block w-fit bg-yellow-400 text-black text-xs font-bold px-3 py-1 rounded">
+          ИНТЕРНЕТ-МАГАЗИН
+        </span>
+        <h3 class="text-white text-2xl font-bold">Rare Mod</h3>
+        <p class="text-gray-400 leading-relaxed">
+          Rare Mod uslubli kiyim brendi uchun onlayn savdo va qulay xarid qilish uchun moslashtirilgan zamonaviy sayt.
+        </p>
+        <div class="flex flex-wrap gap-4 mt-2">
+          <span class="text-yellow-400 text-sm font-medium">#Fashion</span>
+          <span class="text-yellow-400 text-sm font-medium">#E-commerce</span>
+          <span class="text-yellow-400 text-sm font-medium">#Shopping</span>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-[#0f1729] rounded-xl p-8 flex flex-col gap-4">
+        <span class="inline-block w-fit bg-yellow-400 text-black text-xs font-bold px-3 py-1 rounded">
+          КОРПОРАТИВНЫЙ САЙТ
+        </span>
+        <h3 class="text-white text-2xl font-bold">ЛенКартофель</h3>
+        <p class="text-gray-400 leading-relaxed">
+          Yangi sabzavotlarni ulgurji va chakana savdo qiladigan kompaniya uchun zamonaviy sayt.
+        </p>
+        <div class="flex flex-wrap gap-4 mt-2">
+          <span class="text-yellow-400 text-sm font-medium">#Опт</span>
+          <span class="text-yellow-400 text-sm font-medium">#Розница</span>
+          <span class="text-yellow-400 text-sm font-medium">#Овощи</span>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-[#0f1729] rounded-xl p-8 flex flex-col gap-4">
+        <span class="inline-block w-fit bg-yellow-400 text-black text-xs font-bold px-3 py-1 rounded">
+          КОРПОРАТИВНЫЙ САЙТ
+        </span>
+        <h3 class="text-white text-2xl font-bold">Lucky Trust</h3>
+        <p class="text-gray-400 leading-relaxed">
+          Buxgalteriya kompaniyasi uchun xizmatlar tariflari, ariza shakli va aloqa telefon raqami bilan korporativ sayt.
+        </p>
+        <div class="flex flex-wrap gap-4 mt-2">
+          <span class="text-yellow-400 text-sm font-medium">#Бухгалтерия</span>
+          <span class="text-yellow-400 text-sm font-medium">#Тарифы</span>
+          <span class="text-yellow-400 text-sm font-medium">#Заявки</span>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="bg-[#0f1729] rounded-xl p-8 flex flex-col gap-4">
+        <span class="inline-block w-fit bg-yellow-400 text-black text-xs font-bold px-3 py-1 rounded">
+          TELEGRAM MINI APP
+        </span>
+        <h3 class="text-white text-2xl font-bold">Real Estate Platform</h3>
+        <p class="text-gray-400 leading-relaxed">
+          Telegram uchun ko'chmas mulk qidirish va joylashtirish tizimi. PWA va CRM integratsiyasi.
+        </p>
+        <div class="flex flex-wrap gap-4 mt-2">
+          <span class="text-yellow-400 text-sm font-medium">#Vue.js</span>
+          <span class="text-yellow-400 text-sm font-medium">#Tailwind</span>
+          <span class="text-yellow-400 text-sm font-medium">#Firebase</span>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="bg-[#0f1729] rounded-xl p-8 flex flex-col gap-4">
+        <span class="inline-block w-fit bg-yellow-400 text-black text-xs font-bold px-3 py-1 rounded">
+          SAAS & CRM
+        </span>
+        <h3 class="text-white text-2xl font-bold">Omni-Channel CRM Bot</h3>
+        <p class="text-gray-400 leading-relaxed">
+          Telegramda lidlarni avtomatik qayta ishlaydigan universal CRM tizimi.
+        </p>
+        <div class="flex flex-wrap gap-4 mt-2">
+          <span class="text-yellow-400 text-sm font-medium">#Python</span>
+          <span class="text-yellow-400 text-sm font-medium">#Aiogram</span>
+          <span class="text-yellow-400 text-sm font-medium">#FastAPI</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="tariflar" class="py-16">
+  <div class="container max-w-[1200px]  mx-auto px-4">
+    <h2 class="text-3xl font-bold mb-8">Xizmat ko'rsatish tariflari</h2>
+
+    <div class="flex flex-col gap-6">
+
+      <!-- Card 1 -->
+      <div class="bg-gray-100 rounded-2xl p-8 flex items-center justify-between">
+        <div class="flex items-start gap-6">
+          <div class="w-14 h-14 bg-yellow-400 rounded-full flex items-center justify-center shrink-0 text-2xl">
+       <i class="fa-solid fa-globe"></i>
+            
+          </div>
+          <div>
+            <h3 class="text-xl font-bold mb-2">Sayt xizmat ko'rsatish</h3>
+            <p class="text-gray-500 max-w-lg">
+              Lending va korporativ saytlar — qo'llab-quvvatlash, yangilanishlar va hosting.
+            </p>
+          </div>
+        </div>
+        <span class="bg-black text-yellow-400 font-bold text-sm px-5 py-3 rounded-full whitespace-nowrap">
+          500 000 so'mdan
+        </span>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-gray-100 rounded-2xl p-8 flex items-center justify-between">
+        <div class="flex items-start gap-6">
+          <div class="w-14 h-14 bg-yellow-400 rounded-full flex items-center justify-center shrink-0 text-2xl">
+            <i class="fa-solid fa-database"></i>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold mb-2">CRUD-tizim</h3>
+            <p class="text-gray-500 max-w-lg">
+              CRUD-amallar (yaratish, o'qish, yangilash, o'chirish) bilan ishlaydigan loyihalar uchun ma'lumotlar bazasi + interfeys.
+            </p>
+          </div>
+        </div>
+        <span class="bg-black text-yellow-400 font-bold text-sm px-5 py-3 rounded-full whitespace-nowrap">
+          4 000 000 so'mdan
+        </span>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-gray-100 rounded-2xl p-8 flex items-center justify-between">
+        <div class="flex items-start gap-6">
+          <div class="w-14 h-14 bg-yellow-400 rounded-full flex items-center justify-center shrink-0 text-2xl">
+             <i class="fa-solid fa-users text-2xl text-black"></i> 
+          
+          </div>
+          <div>
+            <h3 class="text-xl font-bold mb-2">CRM / ERP tizimlari</h3>
+            <p class="text-gray-500 max-w-lg">
+              Biznes jarayonlarini avtomatlashtirish uchun kompleks CRM va ERP tizimlari.
+            </p>
+          </div>
+        </div>
+        <span class="bg-black text-yellow-400 font-bold text-sm px-5 py-3 rounded-full whitespace-nowrap">
+          8 000 000 so'mdan
+        </span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="bg-[#111111] text-white pt-12 sm:pt-16">
+  
+  <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 sm:gap-8 pb-10 text-center sm:text-left">
+
+      <div class="flex flex-col items-center sm:items-start">
+        <a href="#hero" class="flex items-center gap-3 mb-4">
+          <div class="w-10 h-10 rounded-xl bg-[#F7C107] flex items-center justify-center shrink-0">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2.5"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+          </div>
+          <h1 class="text-2xl font-bold">Craft Studio</h1>
+        </a>
+        <p class="text-gray-400 text-sm leading-relaxed max-w-xs">
+          Biznesingiz uchun zamonaviy IT yechimlar — saytlar, botlar va mobil ilovalar yaratamiz.
+        </p>
+      </div>
+
+      <div class="flex flex-col items-center sm:items-start">
+        <h3 class="text-lg font-bold mb-4">Tezkor havolalar</h3>
+        <ul class="flex flex-col gap-3 text-gray-400 text-sm">
+          <li><a href="#hero" class="hover:text-[#F7C107] transition-colors duration-200">Bosh Sahifa</a></li>
+          <li><a href="#services" class="hover:text-[#F7C107] transition-colors duration-200">Xizmatlar</a></li>
+          <li><a href="#" class="hover:text-[#F7C107] transition-colors duration-200">Loyihalar</a></li>
+          <li><a href="#" class="hover:text-[#F7C107] transition-colors duration-200">Tariflar</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col items-center sm:items-start">
+        <h3 class="text-lg font-bold mb-4">Aloqa</h3>
+        <ul class="flex flex-col gap-3 text-gray-400 text-sm">
+          <li class="flex items-center gap-2">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="#F7C107" class="shrink-0"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <a href="tel:+998772654355" class="hover:text-[#F7C107] transition-colors duration-200">+998 (77) 265-43-55</a>
+          </li>
+          <li class="flex items-center gap-2">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F7C107" stroke-width="2" class="shrink-0"><path d="M22 6l-10 7L2 6"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg>
+            <a href="mailto:info@craftstudio.uz" class="hover:text-[#F7C107] transition-colors duration-200">info@craftstudio.uz</a>
+          </li>
+          <li class="flex items-center gap-2">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="#F7C107" class="shrink-0"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"></path></svg>
+            <span>Toshkent, O'zbekiston</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col items-center sm:items-start">
+        <h3 class="text-lg font-bold mb-4">Ijtimoiy tarmoqlar</h3>
+        <div class="flex items-center gap-3">
+          <a href="https://t.me/javohirazam0v" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/10 hover:bg-[#F7C107] hover:text-black flex items-center justify-center transition-colors duration-200">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.5 4.5L2.5 12l6 2 2 6 3-4 5 4z"></path></svg>
+          </a>
+          <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-[#F7C107] hover:text-black flex items-center justify-center transition-colors duration-200">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"></circle></svg>
+          </a>
+          <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-[#F7C107] hover:text-black flex items-center justify-center transition-colors duration-200">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.5.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02.8-.22 1.65-.33 2.5-.33.85 0 1.7.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10 10 0 0 0 22 12c0-5.52-4.48-10-10-10z"></path></svg>
+          </a>
+          <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-[#F7C107] hover:text-black flex items-center justify-center transition-colors duration-200">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.48 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23h-4V8zm7.5 0h3.83v2.05h.06c.53-1 1.83-2.05 3.77-2.05C19.9 8 21.5 10 21.5 13.9V23h-4v-8.1c0-1.93-.04-4.4-2.68-4.4-2.68 0-3.09 2.1-3.09 4.27V23h-4V8z"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-white/10 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-center">
+      <p class="text-gray-500 text-xs sm:text-sm">© 2026 Craft Studio. Barcha huquqlar himoyalangan.</p>
+      <p class="text-gray-500 text-xs sm:text-sm">Sevgi bilan yaratildi ❤️</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+ 
+</script>
+  <script src="script.js"></script>
+</body>
+</html>
